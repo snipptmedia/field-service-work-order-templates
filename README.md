@@ -1,6 +1,6 @@
 # Multi-visit field service work order templates
 
-Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. Fieldproxy publishes a [walkthrough and interactive work order form](https://fieldproxy.app/templates/multi-visit-work-order/).
+Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. Fieldproxy publishes a [walkthrough and interactive work order form](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme).
 
 | File | When to use it |
 | --- | --- |
