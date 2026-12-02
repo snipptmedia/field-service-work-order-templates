@@ -1,0 +1,4 @@
+job_id,customer,site,asset_id,approved_scope,job_status,visit_id,visit_date,technician,visit_outcome,next_action,action_owner,next_action_due
+WO-1042,Example Customer,Example Site A,ASSET-17,Diagnose reported fault; obtain approval before replacement,Waiting for approval,WO-1042-V1,2026-11-23,Technician A,Diagnosis recorded; replacement proposed,Request approval for revised scope and parts,Service coordinator,2026-11-24
+WO-1042,Example Customer,Example Site A,ASSET-17,Approved replacement and functional verification,Waiting for parts,WO-1042-V2,2026-11-26,Technician B,Replacement deferred: required part not available,"Confirm part receipt, then agree access window",Parts coordinator,2026-11-27
+WO-1042,Example Customer,Example Site A,ASSET-17,Approved replacement and functional verification,Ready for review,WO-1042-V3,2026-11-30,Technician B,Replacement completed; test evidence recorded,Review evidence and confirm job closure,Service manager,2026-12-01
