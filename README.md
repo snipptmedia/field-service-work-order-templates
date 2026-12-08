@@ -8,6 +8,12 @@ Use one work order to track a service job from the first call through return vis
 | [Worked example (CSV)](multi-visit-work-order-example.csv) | Follow fictional job `WO-1042` through diagnosis, a return delayed by a missing part, and a completed replacement awaiting review. [See the filled HVAC work order and download the PDF](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#hvac-work-order-example). |
 | [Fillable work order (PDF)](multi-visit-work-order-form.pdf) | Fill it electronically or print a copy for the crew. |
 
+## Inside a filled work order
+
+In fictional job `WO-1042`, the repair was approved on visit two, but the replacement motor was still on order. The parts coordinator owns the next update on November 27. Dispatch can agree on a return window once the motor arrives.
+
+[![Visit two of WO-1042. The parts coordinator must confirm motor receipt before arranging access for the return visit.](https://fieldproxy.app/assets/fieldproxy/hvac-work-order-example.png)](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#hvac-work-order-example)
+
 ## A handoff to try with your crew
 
 In the HVAC exercise, a customer wants the first appointment tomorrow for a rooftop fan motor. The replacement is on order. What can the dispatcher promise before the part arrives, and who will call the customer back?
