@@ -5,7 +5,7 @@ Use one work order to track a service job from the first call through return vis
 | File | When to use it |
 | --- | --- |
 | [Blank visit log (CSV)](multi-visit-work-order-blank.csv) | Open in Excel or Google Sheets. Add one row per visit and record the outcome, next action, owner and due date. |
-| [Worked example (CSV)](multi-visit-work-order-example.csv) | Follow fictional job `WO-1042` through diagnosis, a return delayed by a missing part, and a completed replacement awaiting review. |
+| [Worked example (CSV)](multi-visit-work-order-example.csv) | Follow fictional job `WO-1042` through diagnosis, a return delayed by a missing part, and a completed replacement awaiting review. [See the filled HVAC work order and download the PDF](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#hvac-work-order-example). |
 | [Fillable work order (PDF)](multi-visit-work-order-form.pdf) | Fill it electronically or print a copy for the crew. |
 
 ## A handoff to try with your crew
