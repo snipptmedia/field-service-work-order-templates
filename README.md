@@ -1,6 +1,6 @@
 # Multi-visit field service work order templates
 
-Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. Fieldproxy publishes a [walkthrough and interactive work order form](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme).
+Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. [Fill in the work order and print it](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#form-title) in your browser, or use one of the files below.
 
 | File | When to use it |
 | --- | --- |
@@ -8,4 +8,10 @@ Use one work order to track a service job from the first call through return vis
 | [Worked example (CSV)](multi-visit-work-order-example.csv) | Follow fictional job `WO-1042` through diagnosis, a return delayed by a missing part, and a completed replacement awaiting review. |
 | [Fillable work order (PDF)](multi-visit-work-order-form.pdf) | Fill it electronically or print a copy for the crew. |
 
-For a dispatcher training exercise, open the example at the second visit. The technician has left the site and the replacement part is still missing. Ask the trainee who owns the next action and what must happen before dispatch books a third visit. Then compare their answer with the visit log.
+## A handoff to try with your crew
+
+In the HVAC exercise, a customer wants the first appointment tomorrow for a rooftop fan motor. The replacement is on order. What can the dispatcher promise before the part arrives, and who will call the customer back?
+
+At the next visit, the technician fits the motor and records the test results. The site requires a supervisor to approve release. What should the next shift see on the work order while that decision is pending?
+
+[Open the Fieldproxy training exercise and compare your answers with the instructor notes](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#training-exercise).
