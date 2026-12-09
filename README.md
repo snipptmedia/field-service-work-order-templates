@@ -1,9 +1,10 @@
 # Multi-visit field service work order templates
 
-Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. [Fill in the work order and print it](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#form-title) in your browser, or use one of the files below.
+Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. [Fill in the work order, export your visits to CSV or print a copy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#form-title) in your browser, or use one of the files below.
 
 | File | When to use it |
 | --- | --- |
+| [HVAC apprentice exercise (one-page PDF)](https://fieldproxy.app/templates/hvac-apprentice-return-visit.pdf) | Print one sheet per pair. The apprentice writes the customer update while a motor is on order. The dispatcher marks what they still need before booking. A QR code opens the worked handoff. |
 | [Offline training pack on Fieldproxy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#offline-training-pack) | Download one ZIP before a class or shift meeting. It includes the blank forms, the three-visit example, the filled HVAC work order and a handoff exercise for pairs. |
 | [Excel visit log on Fieldproxy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme) | Choose **Download visit log (Excel)** for a blank, filterable workbook. Filter by job ID to see every visit, or by action owner to see who handles the next step. A second tab shows all three visits for `WO-1042`. |
 | [Blank visit log (CSV)](multi-visit-work-order-blank.csv) | Open in Excel or Google Sheets. Add one row per visit and record the outcome, next action, owner and due date. |
