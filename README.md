@@ -15,6 +15,20 @@ In fictional job `WO-1042`, the repair was approved on visit two, but the replac
 
 [![Visit two of WO-1042. The parts coordinator must confirm motor receipt before arranging access for the return visit.](https://fieldproxy.app/assets/fieldproxy/hvac-work-order-example.png)](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#hvac-work-order-example)
 
+## Test a CSV import with one job and three visits
+
+Use the [fictional visit log](multi-visit-work-order-example.csv) in your maintenance system’s import preview. Map `job_id` to the parent work order and `visit_id` to the unique key for each visit. If the importer matches rows on `job_id` alone, successive visits can overwrite one another.
+
+Check the preview against these three checkpoints before importing your own records.
+
+| Visit | Status at the end of that visit | Who owns the next action? |
+| --- | --- | --- |
+| WO-1042-V1 | Waiting for approval | Service coordinator |
+| WO-1042-V2 | Waiting for parts | Parts coordinator |
+| WO-1042-V3 | Ready for review | Service manager |
+
+You should see one job, three distinct visits and a final review due December 1, 2026. The job is still open at the last handoff. If your system supports only one row per work order, keep the visit log as a separate sheet keyed by `visit_id` and link each visit back to `WO-1042`.
+
 ## A handoff to try with your crew
 
 In the HVAC exercise, a customer wants the first appointment tomorrow for a rooftop fan motor. The replacement is on order. What can the dispatcher promise before the part arrives, and who will call the customer back?
