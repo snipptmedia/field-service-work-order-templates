@@ -2,6 +2,8 @@
 
 Use one work order to track a service job from the first call through return visits. Keep the same job ID on every row and give each visit its own visit ID. [Fill in the work order, export your visits to CSV or print a copy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#form-title) in your browser, or use one of the files below.
 
+[Descargar el formato de orden de trabajo en español](https://fieldproxy.app/es/plantillas/orden-de-trabajo-de-mantenimiento/). Incluye un registro en blanco y un ejemplo de mantenimiento con tres visitas. En la segunda, el motor está pedido. El registro indica quién debe confirmar que llegó antes de fijar la próxima cita.
+
 | File | When to use it |
 | --- | --- |
 | [HVAC apprentice exercise (one-page PDF)](https://fieldproxy.app/templates/hvac-apprentice-return-visit.pdf) | Print one sheet per pair. The apprentice writes the customer update while a motor is on order. The dispatcher marks what they still need before booking. A QR code opens the worked handoff. |
