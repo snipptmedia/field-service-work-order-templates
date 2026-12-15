@@ -6,6 +6,7 @@ Use one work order to track a service job from the first call through return vis
 
 | File | When to use it |
 | --- | --- |
+| [Editable HVAC work order (Word) and filled example](https://fieldproxy.app/industry-packs/hvac/?via=github-readme) | Use one sheet per visit. Record the approved work, the part on order and the next customer update. The example shows what to promise before the motor arrives. |
 | [HVAC apprentice exercise (one-page PDF)](https://fieldproxy.app/templates/hvac-apprentice-return-visit.pdf) | Print one sheet per pair. The apprentice writes the customer update while a motor is on order. The dispatcher marks what they still need before booking. A QR code opens the worked handoff. |
 | [Offline training pack on Fieldproxy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme#offline-training-pack) | Download one ZIP before a class or shift meeting. It includes the blank forms, the three-visit example, the filled HVAC work order and a handoff exercise for pairs. |
 | [Excel visit log on Fieldproxy](https://fieldproxy.app/templates/multi-visit-work-order/?via=github-readme) | Choose **Download visit log (Excel)** for a blank, filterable workbook. Filter by job ID to see every visit, or by action owner to see who handles the next step. A second tab shows all three visits for `WO-1042`. |
