@@ -24,6 +24,8 @@ In fictional job `WO-1042`, the repair was approved on visit two, but the replac
 
 Use the [fictional visit log](multi-visit-work-order-example.csv) in your maintenance system’s import preview. Map `job_id` to the parent work order and `visit_id` to the unique key for each visit. If the importer matches rows on `job_id` alone, successive visits can overwrite one another.
 
+[Compare the original and imported CSV files in your browser](https://fieldproxy.app/tools/compare-csv-files/?via=github-readme). In the practice import, both files have three rows. One visit is missing and another appears twice. Match on `visit_id` to find both problems, then switch to `job_id` to see why it cannot identify a single visit. For a real check, replace both samples with your own exports. The tool runs locally and can save a report with record numbers and changed column names.
+
 Check the preview against these three checkpoints before importing your own records.
 
 | Visit | Status at the end of that visit | Who owns the next action? |
